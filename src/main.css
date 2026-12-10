@@ -84,7 +84,6 @@ a.anchor {
   z-index: 11;
   position: relative;
   text-align: center;
-  will-change: opacity;
 }
 
 .buffer {
@@ -92,7 +91,6 @@ a.anchor {
   width: 100%;
   z-index: 11;
   position: relative;
-  will-change: opacity;
 }
 
 .h-40 {
